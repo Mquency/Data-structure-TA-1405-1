@@ -1,0 +1,16 @@
+#include <iostream>
+#include "linkedLists.hpp"
+
+using namespace std;
+
+int main(){
+    linkedList mani;
+
+    mani.addFirst(10);
+    mani.addLast(99);
+    mani.addNext(0, 20);
+
+    cout << mani.member(0)->data << mani.member(1)->data << mani.member(2)->data << mani.member(2)->next->data << endl;
+
+    return 0;
+}
