@@ -1,0 +1,17 @@
+# Local development dependencies
+node_modules/
+npm-debug.log*
+
+# Website source is kept locally; docs/ contains the published build.
+/src/
+/dist/
+
+# Local-only website development tooling
+/package.json
+/package-lock.json
+/vite.config.js
+
+# Local environment and editor files
+.DS_Store
+.idea/
+.vscode/
