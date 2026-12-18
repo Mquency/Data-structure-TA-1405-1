@@ -1,0 +1,39 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ImageGallery",
+  "name": "Image credits for the Data Structure TA educational site",
+  "generated": "2026-12-18",
+  "image": [
+    {
+      "@type": "ImageObject",
+      "contentUrl": "images/stack-example.jpg",
+      "name": "Old Books 01.JPG",
+      "creator": { "@type": "Person", "name": "Ch. Maderthoner" },
+      "isBasedOn": "https://commons.wikimedia.org/wiki/File:Old_Books_01.JPG",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "creditText": "Ch. Maderthoner / Wikimedia Commons (CC0 1.0)",
+      "description": "Resized from the 2400 × 2466 source image to 1280 × 1315; no crop or other edits."
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "images/queue-example.jpg",
+      "name": "Queue at Irish grocery store during the 2020 coronavirus pandemic.jpg",
+      "creator": { "@type": "Person", "name": "AugusteBlanqui" },
+      "isBasedOn": "https://commons.wikimedia.org/wiki/File:Queue_at_Irish_grocery_store_during_the_2020_coronavirus_pandemic.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "creditText": "AugusteBlanqui / Wikimedia Commons (CC BY-SA 4.0)",
+      "description": "Resized from the 3024 × 4032 source image to 960 × 1280; no crop or other edits."
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "images/printer-example.jpg",
+      "name": "Library computers.jpg",
+      "creator": { "@type": "Person", "name": "Mshuang2" },
+      "isBasedOn": "https://commons.wikimedia.org/wiki/File:Library_computers.jpg",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "creditText": "Mshuang2 / Wikimedia Commons (CC0 1.0)",
+      "description": "Resized from the 4608 × 3456 source image to 1280 × 960; no crop or other edits."
+    }
+  ],
+  "description": "The SVG diagrams in images/ are original educational diagrams created for this project and are distributed under the repository MIT license."
+}

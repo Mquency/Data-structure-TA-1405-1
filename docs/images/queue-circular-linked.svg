@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" role="img" aria-labelledby="title desc">
+  <title id="title">صف حلقوی پیوندی با اشاره‌گر rear</title>
+  <desc id="desc">rear به گرهٔ آخر اشاره می‌کند و پیوند next آن به اولین گره برمی‌گردد؛ front از rear next به دست می‌آید.</desc>
+  <defs><marker id="nextArrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#1688c7"/></marker></defs>
+  <rect width="760" height="250" rx="24" fill="#eff8ff"/>
+  <g font-family="sans-serif" text-anchor="middle">
+    <g fill="#fff" stroke="#1688c7" stroke-width="2"><rect x="90" y="94" width="120" height="68" rx="12"/><rect x="320" y="94" width="120" height="68" rx="12"/><rect x="550" y="94" width="120" height="68" rx="12"/></g>
+    <g fill="#24213b" font-size="22" font-weight="bold"><text x="150" y="136">10</text><text x="380" y="136">20</text><text x="610" y="136">30</text></g>
+    <path d="M210 128H312M440 128H542" stroke="#1688c7" stroke-width="3" fill="none" marker-end="url(#nextArrow)"/>
+    <path d="M610 92C610 28 150 28 150 92" stroke="#0d9c83" stroke-width="3" fill="none" marker-end="url(#nextArrow)"/>
+    <text x="380" y="20" fill="#087d68" font-size="15">rear-&gt;next به اولین گره اشاره می‌کند</text>
+    <text x="150" y="187" fill="#1688c7" font-size="14">front</text>
+    <text x="610" y="187" fill="#1688c7" font-size="14">rear</text>
+    <text x="380" y="225" fill="#55758a" font-size="14">rear-&gt;next → front</text>
+  </g>
+</svg>

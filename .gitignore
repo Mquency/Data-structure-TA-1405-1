@@ -15,3 +15,6 @@ npm-debug.log*
 .DS_Store
 .idea/
 .vscode/
+
+# Unreleased Slideds that has to be kept secret for now
+/Slides/S02
