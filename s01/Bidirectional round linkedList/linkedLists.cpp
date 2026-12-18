@@ -118,7 +118,7 @@ void linkedList::deleteThis(int x){
     node* target = head;
 
     for(int i = 0; i < x; i++){
-        if(target->next == nullptr){
+        if(target->next == head){
             cout << "index out of order..." << endl;
             exit(1);
         }
